@@ -1,7 +1,7 @@
 
-  # Royal Food Hotel Management UI
+  # FORK & FLAMES
 
-  This is a code bundle for Royal Food Hotel Management UI. The original project is available at https://www.figma.com/design/gerAYOkRJbtRcnsl4H5eL1/Royal-Food-Hotel-Management-UI.
+  This is a code bundle for Fork & Flames.
 
   ## Running the code
 
